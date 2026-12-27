@@ -236,14 +236,14 @@ certs.forEach((c,i)=>{
  let obj=shot(4,'award','<div class="label">Credentials &nbsp; '+pad(i+1)+' / 06</div><h2>'+c.alt+'</h2><div class="stamp">'+dates[i]+'</div><button class="paper" aria-label="Enlarge '+c.alt+'"><img data-file="'+c.url+'" alt="'+c.alt+' certificate preview"></button><p>'+c.issuer+(i===5?'<br>Créer et Optimiser un Site Web Performant en Temps Record':'')+'</p><div class="actions"><button class="cv">Open preview ↗</button><small>'+(i===3||i===5?'Attendance':'Completion')+'</small></div>',.45);
  obj.paper=obj.node.querySelector('.paper');obj.paper.onclick=obj.node.querySelector('.cv').onclick=()=>enlarge(certs,i)
 });
-shot(5,'contact','<div class="label">Contact · Casablanca</div><h2>Let’s work<br><em>together.</em></h2><p>I’m available for a final-year internship from March 1 to 31, 2027, and welcome professional opportunities.</p><a class="mail" href="mailto:adilaameur451@gmail.com">adilaameur451@gmail.com</a><div class="actions"><a class="primary cv" href="Adil-Aameur-CV.pdf?v=8ede875a2cdd" download="CV_Adil_Aameur_Fullstack_Public.pdf">Download CV ↓</a><a href="https://github.com/adilaameur451-source" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/adil-aameur-276632299/">LinkedIn ↗</a></div>');
+shot(5,'contact','<div class="label">Contact · Casablanca</div><h2>Let’s work<br><em>together.</em></h2><p>I’m available for a final-year internship from March 1 to 31, 2027, and welcome professional opportunities.</p><a class="mail" href="mailto:adilaameur451@gmail.com">adilaameur451@gmail.com</a><div class="actions"><a class="primary cv" href="Adil-Aameur-CV.pdf?v=bf177ea80e5d" download="CV_Adil_Aameur_Fullstack_Public.pdf">Download CV ↓</a><a href="https://github.com/adilaameur451-source" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/adil-aameur-276632299/">LinkedIn ↗</a></div>');
 const total=moments.at(-1).end;
 for(const o of moments){
  const n=o.node;o.parts=[...n.querySelector('.copy').children].filter(k=>!k.matches('.rig,.paper'));o.icons=[...n.querySelectorAll('.mark')];
  const title=n.querySelector('h1,h2');for(const part of [title,...title.querySelectorAll('em')])for(const t of [...part.childNodes])if(t.nodeType===3)t.replaceWith(...t.textContent.split(/(\s+)/).filter(Boolean).map(w=>{if(!w.trim())return document.createTextNode(w);let a=el('span','word');a.textContent=w;return a}));
  o.words=[...n.querySelectorAll('.word')];o.loaded=false
 }
-nav.innerHTML=labels.map((s,i)=>'<button data-at="'+chapters[i]+'"><small>'+pad(i+1)+'</small>'+s+'</button>').join('')+'<a class="cv" href="Adil-Aameur-CV.pdf?v=8ede875a2cdd" download="CV_Adil_Aameur_Fullstack_Public.pdf">Download CV ↓</a>';
+nav.innerHTML=labels.map((s,i)=>'<button data-at="'+chapters[i]+'"><small>'+pad(i+1)+'</small>'+s+'</button>').join('')+'<a class="cv" href="Adil-Aameur-CV.pdf?v=bf177ea80e5d" download="CV_Adil_Aameur_Fullstack_Public.pdf">Download CV ↓</a>';
 $('#ticks').innerHTML=chapters.map(i=>'<i style="left:'+moments[i].start/total*100+'%"></i>').join('');
 function loadShot(o){
  if(o.loaded)return;
